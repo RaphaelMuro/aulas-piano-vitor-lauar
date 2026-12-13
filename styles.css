@@ -437,6 +437,21 @@ address {
   .rodape {
     padding-bottom: 28px;
   }
+
+  .palco {
+    max-width: var(--largura);
+    margin: clamp(56px, 8vw, 120px) auto 0;
+    padding: 0 var(--gutter);
+  }
+
+  .palco img {
+    height: auto;
+    border-radius: 4px;
+  }
+
+  .palco-texto {
+    padding: 48px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
